@@ -13,3 +13,5 @@ When the app sets new state, after fetching data and after receiving new filteri
 Using `useTransition`, we can prevent the blocking of the UI and allow the state update to be interrupted in favour of more important state updates.
 
 Implement the hook in order to improve the UX for filtering this list of photos.
+
+- [useTransition](https://react.dev/reference/react/useTransition)
