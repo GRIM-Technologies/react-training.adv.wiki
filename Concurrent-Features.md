@@ -3,8 +3,8 @@ In the component called `Concurrent.jsx` we see an implementation of a photo fil
 - Fetch photos
 - Render the photos
 - Filter which photos are shown based on:
--- Filter term changing
--- Photo data updating
+  - Filter term changing
+  - Photo data updating
 
 The experience of using this feature is very poor, the number of photos that we're loading is just huge! Let's say that we can't change that. Let's explore what we can do in this example to improve the UX of handling this large dataset.
 
