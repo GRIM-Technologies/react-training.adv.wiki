@@ -1,3 +1,13 @@
+In the component called `Concurrent.jsx` we see an implementation of a photo filtering feature. The general responsibility it has is the following:
+
+- Fetch photos
+- Render the photos
+- Filter which photos are shown based on:
+-- Filter term changing
+-- Photo data updating
+
+The experience of using this feature is very poor, the number of photos that we're loading is just huge! Let's say that we can't change that. Let's explore what we can do in this example to improve the UX of handling this large dataset.
+
 ## Task #1
 
 After an API call to fetch `photos` is completed, we try to render the entire response. Each item in the response contains a URL to an image. If we try to render all of those at the same time, the browser will either freeze or stall for some time, whether the image exists or not.
