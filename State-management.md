@@ -24,3 +24,4 @@ Choose an approach to eliminate prop drilling.
 - **Context API** - Built-in React solution
 - **Redux** - Popular external library
 - **Zustand** - Lightweight alternative
+- **Other** - Or choose your own tool!
