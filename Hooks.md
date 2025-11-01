@@ -22,7 +22,7 @@ Using Redux, move `permissions` into global state so that it can be accessed usi
 
 ### 2.3 Refactor to custom hook
 
-Now that we need `useSelector` to retrieve permissions, it makes sense to refactor the utility function for checking permissions into a hook instead. The hook could be used something like this:
+Now that we need `useSelector` to retrieve permissions from Redux, it makes sense to refactor the utility function for checking permissions into a hook instead. The hook could be used something like this:
 ```js
 const mayViewUsers = usePermission('ACCESS_USERS');
 ```
