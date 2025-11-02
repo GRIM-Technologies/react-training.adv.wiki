@@ -14,3 +14,5 @@ Implement the `useOptimistic` hook in this example, so that the post we're tryin
 If the API call (mock function `deletePost`) completes (promise resolves), the list as it looks after the API call is completed, should be rendered.
 
 If the API call fails (`deletePost` promise rejects), then the post that we tried to delete should be re-added.
+
+_Note that if we're not using what React calls "Server actions" or "form actions", we must label our optimistic updates as transitions using `startTransition`._ 
