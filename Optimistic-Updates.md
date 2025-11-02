@@ -16,3 +16,16 @@ If the API call (mock function `deletePost`) completes (promise resolves), the l
 If the API call fails (`deletePost` promise rejects), then the post that we tried to delete should be re-added.
 
 _Note that if we're not using what React calls "Server actions" or "form actions", we must label our optimistic updates as transitions using `startTransition`._ 
+
+### Optional
+
+In order to get rid of the `startTransition` around our optimistic update, we need to use form action or server actions. To make this example more realistic, implement the Delete as a form action instead.
+
+```js
+<form action={theFormAction}>
+  ...
+  <button type="submit">Delete</button>
+</form>
+```
+
+It may seem unintuitive to have a form for a simple Delete button, but for the sake of understanding the implementation requirements it will help our learning.
